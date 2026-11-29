@@ -14,11 +14,11 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.4.5",
-    "@astrojs/mdx": "^8.1.1",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/sitemap": "^3.7.6",
     "@sveltia/cms": "^5.0.5",
-    "astro": "^7.4.2",
+    "astro": "^7.4.13",
     "astro-typewriter": "^1.2.0",
     "github-slugger": "^2.0.0",
     "reading-time": "^1.5.0",
@@ -27,11 +27,11 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@biomejs/biome": "2.6.3",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/mdast": "^4.0.4",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "tailwindcss": "^4.3.3"
+    "lint-staged": "^17.6.3",
+    "tailwindcss": "^4.3.5"
   },
   "allowScripts": {
     "esbuild": true
